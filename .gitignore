@@ -9,6 +9,9 @@
 # production
 /dist
 
+# large files
+public/myintroduction.mov
+
 # misc
 .DS_Store
 .env.local
