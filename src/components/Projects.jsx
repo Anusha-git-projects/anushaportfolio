@@ -2,6 +2,13 @@ import React, { useState } from 'react';
 
 const projects = [
   {
+    image: `${import.meta.env.BASE_URL}portfolio/wear-what-you-own/assets/project-cover.webp`,
+    title: 'Wear What You Own',
+    description: 'I built a digital wardrobe to help people restyle what they already own before buying something new. The project explores how wardrobe reuse and secondhand exchange can address textile waste.',
+    tech: ['Textile sustainability', 'Next.js', 'Supabase'],
+    caseStudy: `${import.meta.env.BASE_URL}portfolio/wear-what-you-own/`
+  },
+  {
     image: '/project1.png',
     title: 'Azure Databricks and Spark',
     description: 'I built an Azure Databricks pipeline (Bronze–Silver–Gold) using PySpark & Delta Lake for B2B analytics and developed a Power BI Sales Forecasting dashboard utilizing time-series insights for business decisions. This was part of a project involving the building and migration of large-scale ADAS data platforms in collaboration with Bosch, CARIAD, and Volkswagen. I led the migration of 20+ teams from Azure-native workflows to Azure Databricks, processing crores of records with 100% data accuracy.',
@@ -45,7 +52,7 @@ const Projects = () => {
         fontSize: '1.1rem',
         lineHeight: 1.6
       }}>
-        Here are some of my recent projects that showcase my expertise in data analytics and business intelligence
+        A selection of my work in data analytics, product design and textile sustainability.
       </p>
       <div style={{
         display: 'grid',
@@ -72,7 +79,7 @@ const Projects = () => {
                 : '0 10px 30px rgba(0,0,0,0.1)',
               transition: 'all 0.4s ease',
               transform: hoveredIndex === idx ? 'translateY(-10px)' : 'translateY(0)',
-              cursor: 'pointer'
+              cursor: project.link ? 'pointer' : 'default'
             }}
             onMouseEnter={() => setHoveredIndex(idx)}
             onMouseLeave={() => setHoveredIndex(null)}
@@ -129,6 +136,7 @@ const Projects = () => {
                 marginBottom: '20px',
                 fontSize: '0.95rem'
               }}>{project.description}</p>
+              {project.caseStudy && <a href={project.caseStudy} style={{ color: '#46513a', fontWeight: 650 }}>View the case study →</a>}
               <div style={{ 
                 display: 'flex', 
                 gap: '10px', 

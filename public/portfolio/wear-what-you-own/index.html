@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anusha’s textile waste case study. A digital wardrobe that helps people restyle what they already own.">
+  <meta property="og:title" content="Wear What You Own | Anusha’s Portfolio">
+  <meta property="og:description" content="A textile waste initiative built around an everyday choice: what to wear before buying something new.">
+  <meta property="og:image" content="https://anusha-git-projects.github.io/anushaportfolio/portfolio/wear-what-you-own/assets/project-cover.webp">
+  <title>Wear What You Own | Anusha’s Portfolio</title>
+  <link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar wrap">
+    <a href="../../#projects">← Anusha’s portfolio</a>
+    <a class="text-link" href="https://wear-what-you-own.vercel.app/demo">Open the live demo ↗</a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="project-name">
+      <div class="hero-copy">
+        <p class="eyebrow">Textile waste initiative</p>
+        <h1 id="project-name">Wear What<br>You Own<span>.</span></h1>
+        <p class="intro">I built a digital wardrobe to help people find something to wear in the clothes they already own, before they spend money on something new.</p>
+        <div class="hero-actions"><a class="button" href="#features">Explore the app ↓</a><a class="text-link" href="https://wear-what-you-own.vercel.app/demo">Try the sample wardrobe ↗</a></div>
+      </div>
+      <div class="hero-image">
+        <img class="hero-backdrop" src="assets/project-cover.webp" width="1200" height="750" alt="" fetchpriority="high">
+        <figure class="shot hero-shot"><img src="assets/home.webp" width="688" height="1488" alt="Wear What You Own homepage showing its monochrome textile waste campaign image." fetchpriority="high"></figure>
+      </div>
+    </section>
+    <section class="story wrap" aria-labelledby="why">
+      <div><h2 id="why">Why I built it</h2><p>I started with a question from my own wardrobe. What if getting dressed for a concert, dinner or a workday started with seeing what I already had? I digitised my clothes and used that collection to test the flow from a garment photo to an outfit I would actually wear.</p><p>Wear What You Own makes it easier to rewear a garment, try a new combination or pass an underused piece to someone else.</p></div>
+      <aside class="stat"><strong>92 million tonnes</strong><p>Estimated textile waste generated worldwide each year.</p><a class="text-link" href="https://www.unep.org/en/events/un-day/international-day-of-zero-waste-2025">UN Environment Programme · 2025 ↗</a></aside>
+    </section>
+    <section id="features" class="feature-area wrap" aria-labelledby="walkthrough">
+      <h2 id="walkthrough">Inside the app</h2>
+      <nav aria-label="Case study features"><ul class="feature-links"><li><a href="#closet">See what you already own</a></li><li><a href="#builder">Build and keep a look</a></li><li><a href="#avatar">Try on a saved outfit</a></li><li><a href="#pairing">Ask Jeanie to style one piece</a></li><li><a href="#concert">Dress for an occasion</a></li><li><a href="#feed">Learn with the Fashion Feed</a></li><li><a href="#resale">Pass on what you no longer wear</a></li></ul></nav>
+      <article class="feature" id="closet">
+        <div class="feature-copy"><h3>See what you already own</h3><p>The digital closet turns garment photos into a browsable collection. Topwear, bottomwear, dresses and jumpsuits are grouped so it is easy to find an underused piece before shopping.</p><p class="value">Reuse starts with knowing what is available.</p></div>
+        <div class="gallery"><figure class="shot"><img src="assets/closet.webp" width="688" height="1840" loading="lazy" decoding="async" alt="Public sample closet showing the topwear, bottomwear and dresses grids."><figcaption>Sample wardrobe</figcaption></figure></div>
+      </article>
+      <article class="feature" id="builder">
+        <div class="feature-copy"><h3>Build and keep a look</h3><p>Swipe through garments, lock a piece you want to keep and compare combinations. Save the outfit so it appears in Avatar. The outfit canvas also lets you arrange individual pieces into a flat lay.</p><p class="value">One garment can work in several outfits for different occasions.</p></div>
+        <div class="gallery"><figure class="shot"><img src="assets/builder.webp" width="688" height="1488" loading="lazy" decoding="async" alt="Builder showing the black camp shirt and cream midi skirt arranged together and saved."><figcaption>Saved outfit in Builder</figcaption></figure></div>
+      </article>
+      <article class="feature" id="avatar">
+        <div class="feature-copy"><h3>Try on a saved outfit</h3><p>Choose a saved look in Avatar, then compare the original full-body photo with a generated image of the outfit. The current implementation is a 2D, photo-based preview. It can help you judge colour and silhouette, while size and physical fit still need a real try-on. New hosted renders require an image-enabled provider.</p><p class="value">Saved results can be reopened without another generation.</p></div>
+        <div class="gallery pair"><figure class="shot"><img src="assets/avatar-original.webp" width="688" height="1488" loading="lazy" decoding="async" alt="Avatar in Original view using a generated sample portrait in a charcoal dress."><figcaption>Original sample photo</figcaption></figure><figure class="shot"><img src="assets/avatar-result.webp" width="688" height="1488" loading="lazy" decoding="async" alt="The same sample person shown in the app wearing a dark camp shirt and cream midi skirt."><figcaption>Cached sample try-on</figcaption></figure></div>
+      </article>
+      <article class="feature" id="pairing">
+        <div class="feature-copy"><h3>Ask Jeanie to style one piece</h3><p>Pick a garment or describe the one you want to wear. Jeanie looks for a few complementary pieces in your own wardrobe. A connected vision provider also lets it analyse a garment-only photo.</p><p class="value">A skirt you rarely wear can become the starting point for tomorrow’s outfit.</p></div>
+        <div class="gallery"><figure class="shot"><img src="assets/jeanie-pairing.webp" width="688" height="1488" loading="lazy" decoding="async" alt="Jeanie conversation about styling a cream midi skirt with garments already in the sample closet."><figcaption>Styling a cream midi skirt</figcaption></figure></div>
+      </article>
+      <article class="feature" id="concert">
+        <div class="feature-copy"><h3>Dress for an occasion</h3><p>Ask for something to wear to a night concert. Jeanie gives distinct combinations from available clothes and links to styling inspiration. The sample uses a black camp shirt and cream midi skirt as available alternatives to the reference look. The screenshots follow that pairing from Jeanie to Builder and Avatar. If you ask to shop, Jeanie can look outside your closet using your preferred size and budget.</p><p class="value">Try an outfit you own before deciding an occasion calls for a purchase.</p></div>
+        <div class="gallery"><figure class="shot"><img src="assets/jeanie-concert.webp" width="688" height="1488" loading="lazy" decoding="async" alt="Jeanie replying to a night-concert prompt with different outfit suggestions from the existing wardrobe."><figcaption>Night-concert prompt and closet suggestions</figcaption></figure></div>
+      </article>
+      <article class="feature" id="feed">
+        <div class="feature-copy"><h3>Learn with the Fashion Feed</h3><p>The reading list links to fashion and restyling articles on their original Substack pages. The forum lets people share a restyling question or ask for advice from other members.</p><p class="value">An idea for styling or caring for a garment can give it a reason to stay in use.</p></div>
+        <div class="gallery"><figure class="shot"><img src="assets/fashion-feed.webp" width="688" height="1488" loading="lazy" decoding="async" alt="Fashion Feed with the community post box and the Substack reading list below."><figcaption>Reading list and forum</figcaption></figure></div>
+      </article>
+      <article class="feature" id="resale">
+        <div class="feature-copy"><h3>Pass on what you no longer wear</h3><p>Members can list a piece with a photo, condition, size and optional price. A buyer can message the owner privately to ask about availability or measurements.</p><p class="value">Resale gives clothes a route to another wardrobe and gives buyers a secondhand option.</p></div>
+        <div class="gallery"><figure class="shot"><img src="assets/resale.webp" width="688" height="1840" loading="lazy" decoding="async" alt="Sample secondhand listing for olive linen trousers with an optional price and a private inquiry form."><figcaption>Sample resale listing and seller inquiry</figcaption></figure></div>
+      </article>
+      <p class="visual-note">The walkthrough uses app screenshots with sample garments and sample community posts. I generated the Avatar comparison from a fictional portrait and loaded it into the app’s local cache for the walkthrough.</p>
+    </section>
+    <section class="outcomes" aria-labelledby="impact">
+      <div class="wrap outcome-inner"><h2 id="impact">How I would measure impact</h2><p>This is a working prototype. The walkthrough shows the product flow. A user study would be needed to quantify savings or textile waste avoided.</p><div class="measure-grid">
+        <article><h3>Cost</h3><p>Track planned purchases skipped or delayed after a closet suggestion. Record the item, intended price and whether the person later bought it. Report confirmed outcomes separately from intentions.</p></article><article><h3>Garment use</h3><p>Track repeat wears, pieces brought back into use and confirmed secondhand handovers. Compare these with a short baseline period before using the app.</p></article>
+      </div></div>
+    </section>
+    <section class="skills wrap" aria-labelledby="skills">
+      <h2 id="skills">Skills and tools</h2><dl><div><dt>Sustainability research</dt><dd>Connected the textile-waste problem to decisions I could design for and measure, such as rewearing a garment or skipping a planned purchase.</dd></div><div><dt>Product and interaction design</dt><dd>Prototyped a phone-first closet, swipeable outfit builder and an occasion-based chat. Used my wardrobe to refine the garment categories and the path between screens.</dd></div><div><dt>Web development and privacy</dt><dd>Built the application with Next.js and TypeScript. Used Supabase Auth, PostgreSQL and private Storage with row-level access rules. Used GitHub for version control and Vercel for deployment.</dd></div><div><dt>Image and AI workflows</dt><dd>Used Sharp for wardrobe photo processing. Connected OpenAI and Gemini for image editing and added Claude as a styling option. Added an explicit generate action, original-photo comparison and a cache to reuse prior try-ons.</dd></div></dl>
+    </section>
+  </main>
+  <footer class="footer wrap"><a href="../../#projects">← Back to featured projects</a><a class="text-link" href="https://wear-what-you-own.vercel.app/demo">Open Wear What You Own ↗</a></footer>
+</body>
+</html>
