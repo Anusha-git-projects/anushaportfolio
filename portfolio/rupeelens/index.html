@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anusha Gahukar's RupeeLens redesign and six-feature walkthrough for international students.">
+  <title>RupeeLens | Anusha Gahukar</title>
+  <link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap topbar">
+    <a href="../../#projects">? Anusha?s portfolio</a>
+    <a href="https://github.com/Anusha-git-projects/rupeelens">View the code ?</a>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">RupeeLens</h1>
+      <p class="subtitle">Student finance across borders</p>
+      <p>I wanted to show what a finance app can do for an international student before and after a move. Before leaving, students may need to estimate how much cash to set aside for rent, deposits and insurance. After arrival, they may be learning how to read a payslip, track spending in a new currency or assess what family will receive after transfer fees. I redesigned RupeeLens and built this walkthrough around those decisions.</p>
+      <a class="button" href="https://rupeelens-anusha.vercel.app/">Try the live demo ?</a>
+      <p class="hint">Select <strong>Include Indian sample data for May and June 2026</strong>, then <strong>Continue as guest</strong>. Change <strong>Country</strong> to try another workspace. Use fictional data in the public demo. Guest edits are temporary.</p>
+    </section>
+    <section class="overview" aria-labelledby="how">
+      <h2 id="how">How it works</h2>
+      <p>RupeeLens began as a personal-finance dashboard for Indian users. It now supports separate workspaces for India, the United States, Australia and all 27 EU member states. An Indian student moving to Germany, for example, can keep their rupee and euro records separate, review an arrival checklist and estimate the cost of sending money home.</p>
+      <p>Statement imports are parsed into a preview so users can see how dates, merchants, categories and amounts were interpreted. Confirmed rows feed the ledger, monthly dashboard, reports and budgets. RupeeLens separates card repayments and transfers from purchases to avoid counting the same spending twice. Merchant rules can carry category corrections forward. Each country&#x27;s transactions, budgets and uploads are kept in its own workspace. Statements are expected to use the workspace currency.</p><p>The portfolio version is a redesign of <a href="https://github.com/mrisahoo1/rupeelens">Mrityunjay Sahoo&#x27;s original RupeeLens</a>. My work on this edition focused on the visual refresh, the guest-demo experience and the walkthrough below.</p>
+    </section>
+    <section class="features" aria-labelledby="walkthrough">
+      <h2 id="walkthrough">Six features in the redesigned app</h2>
+      <p>The screenshots come from a browser walkthrough of the redesigned build using fictional statements, amounts and quotes. Click a screenshot to inspect it at full size.</p>
+      <nav aria-label="Walkthrough features"><ul><li><a href="#spending-dashboard">Spending</a></li> <li><a href="#monthly-budgets">Budgets</a></li> <li><a href="#statement-preview">Imports</a></li> <li><a href="#moving-guide">Moving guide</a></li> <li><a href="#income-tax">Tax estimates</a></li> <li><a href="#transfer-costs">Transfers</a></li></ul></nav>
+      <article id="spending-dashboard">
+        <h3>Monthly spending dashboard</h3>
+        <p>A student can see where their money went over a month, from day-to-day purchases to larger charges. The overview groups spending by category, shows daily activity and explains how refunds, transfers and repayments affect the total.</p>
+        <a class="screenshot" href="screenshots/01-spending-dashboard.png"><img src="screenshots/01-spending-dashboard.png" alt="Redesigned India dashboard with a plum spending chart, category breakdown and June 2026 sample activity." loading="lazy" decoding="async"></a>
+      </article>
+      <article id="monthly-budgets">
+        <h3>Monthly budgets</h3>
+        <p>A student can set an overall limit and category limits for expenses such as food or transport. Each budget shows the amount used and the amount left, which helps a student see how much room remains before the end of the month.</p>
+        <a class="screenshot" href="screenshots/02-monthly-budgets.png"><img src="screenshots/02-monthly-budgets.png" alt="Monthly Budgets screen with overall, dining and transport limits and progress bars." loading="lazy" decoding="async"></a>
+      </article>
+      <article id="statement-preview">
+        <h3>Statement import preview</h3>
+        <p>When a student imports an unfamiliar bank or card export, the preview shows the parsed dates, merchants, categories, amounts and confidence scores. A separate confirmation step lets them review the batch before adding it to their ledger.</p>
+        <a class="screenshot" href="screenshots/03-statement-preview.png"><img src="screenshots/03-statement-preview.png" alt="Statement import preview for a fictional CSV with merchant, amount, spending status and confidence columns." loading="lazy" decoding="async"></a>
+      </article>
+      <article id="moving-guide">
+        <h3>Country-specific moving guide</h3>
+        <p>Switching to Germany brings up a checklist covering documents, registration, health coverage, salary payments, rent and the first payslip. The cash calculator helps a student add up advance rent, a deposit and other upfront expenses before leaving.</p>
+        <a class="screenshot" href="screenshots/04-moving-guide.png"><img src="screenshots/04-moving-guide.png" alt="Germany moving guide showing checklist progress and a sample upfront cash calculation in euros." loading="lazy" decoding="async"></a>
+      </article>
+      <article id="income-tax">
+        <h3>Income tax scenario</h3>
+        <p>A student exploring a job or internship can enter annual taxable income and see an illustrative annual and monthly tax estimate. The app displays the schedule and its assumptions. For filing or take-home pay, students still need to verify residency, withholding and local rules.</p>
+        <a class="screenshot" href="screenshots/05-income-tax.png"><img src="screenshots/05-income-tax.png" alt="German income tax planning screen with example annual taxable income and an estimated tax breakdown." loading="lazy" decoding="async"></a>
+      </article>
+      <article id="transfer-costs">
+        <h3>International transfer cost comparison</h3>
+        <p>A student can enter a provider&#x27;s exchange rate and fees and see the estimated amount a recipient would receive. Comparing the offer with a reference rate helps show how both the exchange margin and separate fees affect the result. The tool calculates the quote without sending money.</p>
+        <a class="screenshot" href="screenshots/06-transfer-costs.png"><img src="screenshots/06-transfer-costs.png" alt="EUR-to-INR transfer quote showing the amount received, fees, exchange margin and effective exchange rate." loading="lazy" decoding="async"></a>
+      </article>
+    </section>
+    <section class="skills" aria-labelledby="skills">
+      <h2 id="skills">Skills used</h2>
+      <ul>
+        <li><strong>Product and interaction design.</strong> Organized the walkthrough around decisions students face before and after a move. Chose the six scenarios and filled them with fictional examples.</li>
+        <li><strong>Frontend development.</strong> Worked in React, TypeScript, Vite and Tailwind CSS. Updated shared components and chart colors to use plum, cream and gold, with DM Sans for the interface and Instrument Serif for headings.</li>
+        <li><strong>Browser verification and deployment.</strong> Used Playwright to exercise and capture the redesigned interface, preserved upstream history in a GitHub fork and deployed the guest demo on Vercel.</li>
+        <li><strong>Technologies behind the app.</strong> FastAPI and SQLAlchemy power the API and ledger. Statement parsing uses pandas, openpyxl and pdfplumber. Currency and country settings shape how the app formats amounts, dates and planning scenarios.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="wrap topbar">
+    <a href="../../#projects">? Back to projects</a>
+    <a href="https://rupeelens-anusha.vercel.app/">Open RupeeLens ?</a>
+  </footer>
+</body>
+</html>
