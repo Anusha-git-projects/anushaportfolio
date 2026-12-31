@@ -2,6 +2,13 @@ import React, { useState } from 'react';
 
 const projects = [
   {
+    image: `${import.meta.env.BASE_URL}portfolio/rupeelens/screenshots/01-spending-dashboard.png`,
+    title: 'RupeeLens',
+    description: 'I redesigned a personal finance dashboard and built a walkthrough for international students who are budgeting for a move, settling in and comparing the cost of sending money home.',
+    tech: ['React', 'TypeScript', 'Playwright'],
+    caseStudy: `${import.meta.env.BASE_URL}portfolio/rupeelens/`
+  },
+  {
     image: `${import.meta.env.BASE_URL}portfolio/wear-what-you-own/assets/project-cover.webp`,
     title: 'Wear What You Own',
     description: 'I built a digital wardrobe to help people restyle what they already own before buying something new. The project explores how wardrobe reuse and secondhand exchange can address textile waste.',
